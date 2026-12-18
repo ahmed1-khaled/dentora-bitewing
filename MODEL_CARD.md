@@ -1,5 +1,9 @@
 # Dentora Bitewing Model Card
 
+## Project team
+
+Dentora is a collaborative project by [Ahmed Khaled](https://github.com/ahmed1-khaled), **Abdelrahman**, and [Ahmed Mohsen](https://github.com/Ahmed-Mohsen-101).
+
 ## Model identity
 
 | Field | Value |
