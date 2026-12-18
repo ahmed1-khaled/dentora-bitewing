@@ -1,5 +1,7 @@
 # Dentora Bitewing Caries Segmentation
 
+[![Model integrity](https://github.com/ahmed1-khaled/dentora-bitewing-caries-segmentation/actions/workflows/model-integrity.yml/badge.svg)](https://github.com/ahmed1-khaled/dentora-bitewing-caries-segmentation/actions/workflows/model-integrity.yml)
+
 Bitewing dental X-ray caries segmentation model artifacts, training records, and evaluation notes.
 
 ## Project context
