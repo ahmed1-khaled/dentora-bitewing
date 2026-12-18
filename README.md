@@ -1,4 +1,4 @@
-# Dentora Bitewing Caries Segmentation
+# Dentora Bitewing
 
 [![Model integrity](https://github.com/ahmed1-khaled/dentora-bitewing-caries-segmentation/actions/workflows/model-integrity.yml/badge.svg)](https://github.com/ahmed1-khaled/dentora-bitewing-caries-segmentation/actions/workflows/model-integrity.yml)
 
@@ -6,7 +6,11 @@ Bitewing dental X-ray caries segmentation model artifacts, training records, and
 
 ## Project context
 
-This repository documents the Bitewing model component developed within the collaborative Dentora dental X-ray project. It contains the model experiments and supporting records described below; it is not the complete Dentora application.
+This repository contains the Bitewing model component from the collaborative Dentora project. The complete application is available in the [Dentora repository](https://github.com/ahmed1-khaled/Dentora).
+
+![Bitewing workflow and validation](assets/bitewing-validation.svg)
+
+**The Dentora project was developed collaboratively by the team, with visible code contributions from [Ahmed Khaled](https://github.com/ahmed1-khaled) and [Ahmed-Mohsen-101](https://github.com/Ahmed-Mohsen-101).**
 
 ## Selected model
 
