@@ -1,0 +1,9 @@
+{
+  "source_v5_sha256": "424faf39206d816d6b38b3aafa97b0f74b7ba447c280d6c6fd0ffe1986662054",
+  "packed_v5_sha256": "424faf39206d816d6b38b3aafa97b0f74b7ba447c280d6c6fd0ffe1986662054",
+  "historical_candidate_copy_sha256": "424faf39206d816d6b38b3aafa97b0f74b7ba447c280d6c6fd0ffe1986662054",
+  "source_and_packed_match": true,
+  "source_and_candidate_copy_match": true,
+  "v5_checkpoint_size_bytes": 26558628,
+  "v5_checkpoint_size_mib": 25.33
+}

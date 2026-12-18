@@ -1,0 +1,24 @@
+{
+  "status": "BUILT",
+  "source_dataset": "D:\\Work\\Dentora\\New folder (2)\\Dentora_Bitewing_Version_5\\data\\processed\\roboflow_v1_caries_tiles_all_train_variants",
+  "selection_policy": "Up to two distinct training variants per source_group_hash; all validation variants retained.",
+  "train_source_images": 878,
+  "validation_source_images": 110,
+  "counts": {
+    "train": {
+      "source_images": 878,
+      "tiles": 3512,
+      "caries_polygons": 6271
+    },
+    "val": {
+      "source_images": 110,
+      "tiles": 440,
+      "caries_polygons": 780
+    }
+  },
+  "integrity": {
+    "source_groups_cross_split": 0,
+    "patient_group_hash_cross_split": 0
+  },
+  "patient_group_note": "patient_group_hash is filename-derived and not verified clinical identity."
+}

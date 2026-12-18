@@ -1,0 +1,19 @@
+DENTORA V5 TRAINING DETAILS — SOURCE-VERIFIED
+Architecture: YOLOv8n-Seg; class 0 = caries
+Initial weights: V3 caries-only checkpoint
+Checkpoint path: D:\Work\Dentora\New folder (2)\Dentora_Bitewing_Version_5\runs\segment\v5_v3_seed_two_variants_b6\weights\best.pt
+Checkpoint bytes: 26558628
+Checkpoint MiB: 25.33
+Checkpoint SHA256: 424faf39206d816d6b38b3aafa97b0f74b7ba447c280d6c6fd0ffe1986662054
+Train variants: 878
+Train tiles: 3512
+Train source groups (filename heuristic): 878
+Train caries polygons: 6271
+Validation source images: 110
+Validation tiles: 440
+Validation caries polygons: 780
+Configured epochs: 6
+Completed epochs in results.csv: 1
+Batch: 6 | imgsz: 640 | optimizer: AdamW | lr0: 0.00005 | amp: False | device: 0
+Patient-group caveat: filename-derived hash, not verified patient identity.
+Dataset caveat: exported images are not guaranteed all Bitewing; labels are not dentist-adjudicated.
