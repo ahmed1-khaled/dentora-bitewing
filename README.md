@@ -22,6 +22,7 @@ This repository contains the selected V3 checkpoint, an experimental V5 checkpoi
 - [Inference protocol](#inference-protocol)
 - [Using the model](#using-the-model)
 - [Reproducing the validation evaluation](#reproducing-the-validation-evaluation)
+- [Validation analysis notebook](#validation-analysis-notebook)
 - [Repository contents](#repository-contents)
 - [Integrity verification](#integrity-verification)
 - [Dataset and evaluation limitations](#dataset-and-evaluation-limitations)
