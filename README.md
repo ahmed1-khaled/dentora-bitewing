@@ -6,6 +6,8 @@
 
 This repository contains the selected V3 checkpoint, an experimental V5 checkpoint, their integrity hashes, training records, and full-image validation comparisons. It documents the Bitewing model component used by the collaborative [Dentora application](https://github.com/ahmed1-khaled/Dentora); it is not a complete dental application or a self-contained dataset package.
 
+**Dentora project team:** [Ahmed Khaled](https://github.com/ahmed1-khaled), **Abdelrahman**, and [Ahmed Mohsen](https://github.com/Ahmed-Mohsen-101).
+
 ![Bitewing tiling workflow and validation comparison](assets/bitewing-validation.svg)
 
 > [!WARNING]
@@ -63,6 +65,10 @@ V5 has slightly higher precision at its selected threshold, but lower recall and
 - F1 is the harmonic mean of precision and recall.
 
 These are **box-level full-image detection metrics produced from a segmentation model**. The evaluator matches lesions with a greedy centroid-in-box rule; the values are not mask-IoU segmentation metrics. The confidence threshold was selected on the same validation set, so this is not an independent test result.
+
+![Bitewing V3 and V5 validation threshold comparison](assets/bitewing-threshold-comparison.svg)
+
+The chart is derived from the committed `reports/full-image-validation-v3-vs-v5.json`. The left panel plots F1 across the saved confidence thresholds; the right panel compares precision, recall, and F1 at the selected operating point for each checkpoint.
 
 ## Selected V3 checkpoint
 
@@ -191,6 +197,14 @@ Use `--device 0` when a compatible CUDA GPU is available. The evaluator checks f
 
 The original dataset and its labels must be used under their own terms. They are not mirrored here.
 
+## Validation analysis notebook
+
+[**Open the Bitewing V3/V5 validation analysis notebook**](notebooks/bitewing-validation-analysis.ipynb).
+
+This notebook reads the committed JSON comparison report and recreates the threshold and metric comparison charts. It is a **report-analysis notebook**, not the original checkpoint-training notebook. The model-training records and the one-epoch V5 status remain documented under [Experimental V5 checkpoint](#experimental-v5-checkpoint).
+
+The original validation radiographs and segmentation labels are not included in this repository, so the notebook does not rerun inference. To reproduce the model evaluation itself, use the full-image evaluator linked in the next section and provide the original validation data.
+
 ## Repository contents
 
 ~~~text
@@ -199,7 +213,10 @@ dentora-bitewing/
 │   └── workflows/
 │       └── model-integrity.yml
 ├── assets/
-│   └── bitewing-validation.svg
+│   ├── bitewing-validation.svg
+│   └── bitewing-threshold-comparison.svg
+├── notebooks/
+│   └── bitewing-validation-analysis.ipynb
 ├── weights/
 │   ├── v3-selected-champion-best.pt
 │   └── v5-experimental-candidate-best.pt
