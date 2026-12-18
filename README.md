@@ -1,54 +1,69 @@
 # Dentora Bitewing Caries Segmentation
 
-Bitewing dental X-ray caries segmentation models and their training and evaluation records.
+Bitewing dental X-ray caries segmentation model artifacts, training records, and evaluation notes.
 
 ## Project context
 
-This model work was developed as part of the collaborative Dentora project. This repository separates the Bitewing model experiments and supporting records from the full application.
-
-Full project: https://github.com/abdoahmed77/Dentora
+This repository documents the Bitewing model component developed within the collaborative Dentora dental X-ray project. It contains the model experiments and supporting records described below; it is not the complete Dentora application.
 
 ## Selected model
 
 V3 is the selected checkpoint based on the saved comparison report.
 
-- File: weights/v3-selected-champion-best.pt
-- SHA-256: 69152339b4d04905b61bce0bf7a3007d45a5ca448f414940cec385d4f8307d12
-- Reported full-image validation F1: 79.21% at confidence 0.17
+- File: `weights/v3-selected-champion-best.pt`
+- SHA-256: `69152339b4d04905b61bce0bf7a3007d45a5ca448f414940cec385d4f8307d12`
+- Reported full-image validation F1: **79.21%** at confidence **0.17**
 
 ## Experimental candidate
 
-V5 is included for traceability, not as the selected model.
+V5 is retained for experiment traceability and is not the selected checkpoint.
 
-- File: weights/v5-experimental-candidate-best.pt
-- SHA-256: 424faf39206d816d6b38b3aafa97b0f74b7ba447c280d6c6fd0ffe1986662054
-- Reported full-image validation F1: 78.61% at confidence 0.22
-- The training record shows one completed epoch, although six epochs were configured.
+- File: `weights/v5-experimental-candidate-best.pt`
+- SHA-256: `424faf39206d816d6b38b3aafa97b0f74b7ba447c280d6c6fd0ffe1986662054`
+- Reported full-image validation F1: **78.61%** at confidence **0.22**
+- The saved training record shows one completed epoch, although six epochs were configured.
 
-These are development-validation results from the same comparison report, not clinical accuracy measurements or independent test results.
+Both reported F1 values come from the same development-validation comparison. They are not independent test results or clinical accuracy measurements.
 
-## Repository contents
+## Repository structure
 
-- weights/ — selected V3 checkpoint and experimental V5 checkpoint.
-- training/ — V5 run arguments, training details, dataset build report, and epoch results.
-- reports/ — full-image comparison report and checkpoint integrity record.
-- checksums.sha256 — hashes for both model files.
+- `weights/` — selected V3 checkpoint and experimental V5 checkpoint.
+- `training/` — V5 arguments, training details, dataset build report, and epoch results.
+- `reports/` — full-image comparison report and checkpoint integrity record.
+- `checksums.sha256` — integrity hashes for both model files.
 
-## Validation limitations
+## Verify checkpoint files
 
-- The comparison report evaluates 110 original images.
-- The validation split was used during model and threshold selection.
+PowerShell:
+
+```powershell
+Get-FileHash .\weights\v3-selected-champion-best.pt -Algorithm SHA256
+Get-FileHash .\weights\v5-experimental-candidate-best.pt -Algorithm SHA256
+```
+
+Linux/macOS:
+
+```bash
+sha256sum weights/v3-selected-champion-best.pt weights/v5-experimental-candidate-best.pt
+```
+
+Compare the output with `checksums.sha256`.
+
+## Evaluation scope and limitations
+
+- The saved comparison report covers 110 original images.
+- The validation split was used during model and confidence-threshold selection.
 - Source grouping uses filename-derived hashes, not verified patient identity.
 - The exported images are not guaranteed to all be Bitewing images.
 - The labels have not been confirmed by a dentist.
-- Independent patient-level validation and dentist-reviewed annotations are required before any clinical use.
+- Independent patient-level evaluation and dentist-reviewed annotations are required before any clinical assessment.
 
 ## Safety
 
-This is a research and learning artifact, not a medical device. It must not be used to make clinical decisions. A qualified dental professional must review all findings.
+This is a research and learning artifact, not a medical device. It must not be used to make clinical decisions. All findings require review by a qualified dental professional.
 
-## Model provenance
+## Contribution and ownership
 
-The Bitewing component is part of the collaborative Dentora project. This repository does not claim ownership of the complete Dentora application or other team members' work.
+The Bitewing component is documented here as part of a collaborative project. This repository does not claim sole authorship of the complete Dentora application or of work contributed by other team members.
 
-No general reuse license is granted for the model weights or source data by this repository. Check the terms of the underlying dataset, pretrained components, and upstream project before reuse or redistribution.
+No general reuse license is granted for the model weights or source data by this repository. Check the applicable dataset terms and contributor permissions before reuse or redistribution.
