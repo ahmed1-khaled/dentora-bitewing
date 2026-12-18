@@ -1,8 +1,8 @@
 # Dentora Bitewing Model Card
 
-## Project team
+## Model authorship and ownership
 
-Dentora is a collaborative project by [Ahmed Khaled](https://github.com/ahmed1-khaled), **Abdelrahman**, and [Ahmed Mohsen](https://github.com/Ahmed-Mohsen-101).
+The Bitewing model development, saved training records, validation analysis, and checkpoint selection are credited solely to [Ahmed Khaled](https://github.com/ahmed1-khaled). Project-level contributors to the wider Dentora application are credited separately in the [main Dentora repository](https://github.com/ahmed1-khaled/Dentora).
 
 ## Model identity
 
